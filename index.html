@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tú decides el futuro</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO -->
+<audio id="ambientSound" loop>
+  <source src="audio/ambient.mp3" type="audio/mpeg">
+</audio>
+
+<!-- INTRO -->
+<div id="intro" class="screen active">
+  <h1>⏳ Año 2026</h1>
+  <p>Simulación del futuro cargando…</p>
+  <button class="start-btn" onclick="iniciarExperiencia()">▶ Iniciar simulación</button>
+</div>
+
+<!-- HISTORIA -->
+<div id="story" class="screen">
+  <p class="story-text">
+    Año 2026.<br><br>
+    Los parques que antes eran vida hoy son solo recuerdos.<br><br>
+    Algunos fueron salvados por personas que decidieron actuar.<br><br>
+    El futuro aún no está escrito.<br>
+    Hoy, tu decisión importa.
+  </p>
+  <button class="continue" onclick="mostrarDecision()">Continuar</button>
+</div>
+
+<!-- DECISIÓN -->
+<div id="decision" class="screen">
+  <h2>🌍 Tú decides cambiar el futuro</h2>
+
+  <div class="options">
+    <button class="good" onclick="futuroBueno()">🌱 Futuro Verde</button>
+    <button class="bad" onclick="futuroMalo()">🏚️ Futuro Abandonado</button>
+  </div>
+
+  <p id="contador">👥 Personas cambiando el futuro: ...</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
